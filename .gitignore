@@ -1,0 +1,45 @@
+# Flutter/Dart specific
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+# Generated file, do not commit
+**/android/local.properties
+**/android/key.properties
+**/android/secrets.properties
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/App.framework
+**/ios/Flutter/App.podspec
+**/ios/Flutter/App.framework.dSYM
+
+# Android specific artifacts
+*.jks
+*.keystore
+*.pk8
+*.p12
+*.key
+*.pem
+**/android/app/google-services.json
+
+# iOS specific artifacts
+Pods/
+.symlinks/
+**/ios/Pods/
+**/ios/Podfile.lock
+**/ios/Runner/GoogleService-Info.plist
+
+# IDE specific
+.idea/
+.vscode/
+*.swp
+*.swo
+*.DS_Store
+
+# SECRETS (Critical for Security)
+lib/core/secrets.dart
+.env
+.agent/
+node_modules/
+docs/
